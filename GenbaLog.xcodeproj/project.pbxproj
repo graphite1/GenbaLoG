@@ -1,0 +1,405 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* GenbaLogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000021 /* GenbaLogApp.swift */; };
+		A10000000000000000000002 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000022 /* AppCoordinator.swift */; };
+		A10000000000000000000003 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000023 /* AppDelegate.swift */; };
+		A10000000000000000000004 /* StartRecordingIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000024 /* StartRecordingIntent.swift */; };
+		A10000000000000000000005 /* AudioMemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000025 /* AudioMemo.swift */; };
+		A10000000000000000000006 /* MemoStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000026 /* MemoStatus.swift */; };
+		A10000000000000000000007 /* MemoTag.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000027 /* MemoTag.swift */; };
+		A10000000000000000000008 /* SharedLaunchAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000028 /* SharedLaunchAction.swift */; };
+		A10000000000000000000009 /* SpeechRecognizerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000029 /* SpeechRecognizerService.swift */; };
+		A1000000000000000000000A /* AudioMemoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002A /* AudioMemoStore.swift */; };
+		A1000000000000000000000B /* RecorderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002B /* RecorderViewModel.swift */; };
+		A1000000000000000000000C /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002C /* HomeView.swift */; };
+		A1000000000000000000000D /* MemoDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002D /* MemoDetailView.swift */; };
+		A1000000000000000000000E /* MemoListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002E /* MemoListView.swift */; };
+		A1000000000000000000000F /* RecorderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002F /* RecorderView.swift */; };
+		A10000000000000000000010 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000030 /* RootTabView.swift */; };
+		A10000000000000000000011 /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000031 /* StatusBadge.swift */; };
+		A10000000000000000000012 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000032 /* Assets.xcassets */; };
+		A10000000000000000000013 /* Speech.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A10000000000000000000033 /* Speech.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000015 /* GenbaLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GenbaLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000016 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000000000000000000017 /* GenbaLog.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GenbaLog.entitlements; sourceTree = "<group>"; };
+		A10000000000000000000021 /* GenbaLogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenbaLogApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000022 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		A10000000000000000000023 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A10000000000000000000024 /* StartRecordingIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartRecordingIntent.swift; sourceTree = "<group>"; };
+		A10000000000000000000025 /* AudioMemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMemo.swift; sourceTree = "<group>"; };
+		A10000000000000000000026 /* MemoStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoStatus.swift; sourceTree = "<group>"; };
+		A10000000000000000000027 /* MemoTag.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoTag.swift; sourceTree = "<group>"; };
+		A10000000000000000000028 /* SharedLaunchAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedLaunchAction.swift; sourceTree = "<group>"; };
+		A10000000000000000000029 /* SpeechRecognizerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechRecognizerService.swift; sourceTree = "<group>"; };
+		A1000000000000000000002A /* AudioMemoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMemoStore.swift; sourceTree = "<group>"; };
+		A1000000000000000000002B /* RecorderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecorderViewModel.swift; sourceTree = "<group>"; };
+		A1000000000000000000002C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A1000000000000000000002D /* MemoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoDetailView.swift; sourceTree = "<group>"; };
+		A1000000000000000000002E /* MemoListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoListView.swift; sourceTree = "<group>"; };
+		A1000000000000000000002F /* RecorderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecorderView.swift; sourceTree = "<group>"; };
+		A10000000000000000000030 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		A10000000000000000000031 /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadge.swift; sourceTree = "<group>"; };
+		A10000000000000000000032 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000033 /* Speech.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Speech.framework; path = System/Library/Frameworks/Speech.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000040 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000013 /* Speech.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000018 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000019 /* GenbaLog */,
+				A10000000000000000000020 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000019 /* GenbaLog */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000021 /* GenbaLogApp.swift */,
+				A10000000000000000000050 /* App */,
+				A10000000000000000000051 /* Intents */,
+				A10000000000000000000052 /* Models */,
+				A10000000000000000000053 /* Services */,
+				A10000000000000000000054 /* Stores */,
+				A10000000000000000000055 /* ViewModels */,
+				A10000000000000000000056 /* Views */,
+				A10000000000000000000032 /* Assets.xcassets */,
+				A10000000000000000000016 /* Info.plist */,
+				A10000000000000000000017 /* GenbaLog.entitlements */,
+				A10000000000000000000057 /* Frameworks */,
+			);
+			path = GenbaLog;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000020 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000015 /* GenbaLog.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000050 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000022 /* AppCoordinator.swift */,
+				A10000000000000000000023 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000051 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000024 /* StartRecordingIntent.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000052 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000025 /* AudioMemo.swift */,
+				A10000000000000000000026 /* MemoStatus.swift */,
+				A10000000000000000000027 /* MemoTag.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000053 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000028 /* SharedLaunchAction.swift */,
+				A10000000000000000000029 /* SpeechRecognizerService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000054 /* Stores */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000002A /* AudioMemoStore.swift */,
+			);
+			path = Stores;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000055 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000002B /* RecorderViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000056 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000002C /* HomeView.swift */,
+				A1000000000000000000002D /* MemoDetailView.swift */,
+				A1000000000000000000002E /* MemoListView.swift */,
+				A1000000000000000000002F /* RecorderView.swift */,
+				A10000000000000000000030 /* RootTabView.swift */,
+				A10000000000000000000058 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000057 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000033 /* Speech.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000058 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000031 /* StatusBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000041 /* GenbaLog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000047 /* Build configuration list for PBXNativeTarget "GenbaLog" */;
+			buildPhases = (
+				A10000000000000000000042 /* Sources */,
+				A10000000000000000000040 /* Frameworks */,
+				A10000000000000000000043 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GenbaLog;
+			productName = GenbaLog;
+			productReference = A10000000000000000000015 /* GenbaLog.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000014 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A10000000000000000000041 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000044 /* Build configuration list for PBXProject "GenbaLog" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000018;
+			productRefGroup = A10000000000000000000020 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000041 /* GenbaLog */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000043 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000012 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000042 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000002 /* AppCoordinator.swift in Sources */,
+				A10000000000000000000003 /* AppDelegate.swift in Sources */,
+				A10000000000000000000001 /* GenbaLogApp.swift in Sources */,
+				A10000000000000000000004 /* StartRecordingIntent.swift in Sources */,
+				A10000000000000000000005 /* AudioMemo.swift in Sources */,
+				A10000000000000000000006 /* MemoStatus.swift in Sources */,
+				A10000000000000000000007 /* MemoTag.swift in Sources */,
+				A10000000000000000000008 /* SharedLaunchAction.swift in Sources */,
+				A10000000000000000000009 /* SpeechRecognizerService.swift in Sources */,
+				A1000000000000000000000A /* AudioMemoStore.swift in Sources */,
+				A1000000000000000000000B /* RecorderViewModel.swift in Sources */,
+				A1000000000000000000000C /* HomeView.swift in Sources */,
+				A1000000000000000000000D /* MemoDetailView.swift in Sources */,
+				A1000000000000000000000E /* MemoListView.swift in Sources */,
+				A1000000000000000000000F /* RecorderView.swift in Sources */,
+				A10000000000000000000010 /* RootTabView.swift in Sources */,
+				A10000000000000000000011 /* StatusBadge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000045 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GenbaLog/GenbaLog.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GenbaLog/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GenbaLog;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A10000000000000000000046 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GenbaLog/GenbaLog.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = GenbaLog/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GenbaLog;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A10000000000000000000048 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A10000000000000000000049 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000044 /* Build configuration list for PBXProject "GenbaLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000048 /* Debug */,
+				A10000000000000000000049 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000047 /* Build configuration list for PBXNativeTarget "GenbaLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000045 /* Debug */,
+				A10000000000000000000046 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000014 /* Project object */;
+}
